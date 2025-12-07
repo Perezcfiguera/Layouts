@@ -7,15 +7,15 @@ const Home = () => {
       >
         <div className="row">
           <div className="col text-center">
-            <h1 className="fw-bold">¡Bienvenidos a React con Layouts!</h1>
+            <h1 className="fw-bold">¡Adquiere los mejores componentes!</h1>
           </div>
         </div>
         <div className="row mt-5">
           <div className="col text-center">
-            <h3>Aqui puedes ir a la vista /login</h3>
+            
             <div className="d-flex justify-content-center">
-              <a href="/login" className="btn btn-outline-danger">
-                Vista Login
+              <a href="/2" className="btn btn-outline-danger">
+                Ver catalogo
               </a>
             </div>
           </div>
